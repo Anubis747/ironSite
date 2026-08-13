@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Política de Privacidade · IronLynk</title>
+<meta name="description" content="Política de Privacidade do IronLynk — como coletamos, usamos e protegemos seus dados pessoais conforme a LGPD." />
+<style>
+  :root {
+    --bg: #000000; --surface: #111114; --border: #26262b;
+    --text: #f5f5f7; --muted: #9a9aa3; --accent: #e5484d;
+    --maxw: 760px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 48px 24px 96px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 8px; flex-wrap: wrap; }
+  .brand { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
+  .brand span { color: var(--accent); }
+  .lang { display: flex; gap: 4px; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 4px; }
+  .lang button { background: none; border: none; color: var(--muted); font-size: 13px; font-weight: 600;
+    padding: 4px 12px; border-radius: 999px; cursor: pointer; }
+  .lang button.active { background: var(--accent); color: #fff; }
+  h1 { font-size: 30px; letter-spacing: -0.03em; margin: 24px 0 4px; }
+  .updated { color: var(--muted); font-size: 13px; margin-bottom: 32px; }
+  h2 { font-size: 18px; margin: 36px 0 10px; letter-spacing: -0.01em; }
+  p, li { color: #dcdce2; font-size: 15px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .note { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px;
+    color: var(--muted); font-size: 13px; margin: 28px 0; }
+  .todo { color: var(--accent); font-weight: 600; }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+  [data-lang] { display: none; }
+  [data-lang].show { display: block; }
+  li[data-lang] { display: none; }
+  li[data-lang].show { display: list-item; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Iron<span>Lynk</span></div>
+    <div class="lang">
+      <button id="bt-pt" class="active" onclick="setLang('pt')">PT</button>
+      <button id="bt-en" onclick="setLang('en')">EN</button>
+    </div>
+  </header>
+
+  <!-- ===================== PT ===================== -->
+  <div data-lang="pt" class="show">
+    <h1>Política de Privacidade</h1>
+    <p class="updated">Última atualização: 06 de junho de 2026</p>
+
+    <div class="note">⚖️ Documento base redigido a partir do mapeamento real de dados do aplicativo e das práticas de mercado, em conformidade com a LGPD (Lei 13.709/2018). <span class="todo">[Pendente de revisão jurídica e do preenchimento da razão social/CNPJ.]</span></div>
+
+    <h2>1. Quem somos</h2>
+    <p>O IronLynk é uma plataforma que conecta atletas, personal trainers e nutricionistas. Esta política descreve como coletamos, usamos, compartilhamos e protegemos seus dados pessoais, em conformidade com a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
+
+    <h2>2. Controlador e Encarregado (DPO)</h2>
+    <p>Controlador: <span class="todo">[RAZÃO SOCIAL / CNPJ — a preencher]</span>, operando sob a marca IronLynk. Encarregado pelo Tratamento de Dados (DPO): <a href="mailto:contact@ironlynk.app">contact@ironlynk.app</a>.</p>
+
+    <h2>3. Dados que coletamos</h2>
+    <p>Coletamos apenas o necessário para o funcionamento do serviço:</p>
+    <ul>
+      <li><strong>Identificação:</strong> nome completo, e-mail, telefone, data de nascimento, sexo.</li>
+      <li><strong>Localização:</strong> cidade declarada e, opcionalmente, coordenadas aproximadas — usadas para a busca de profissionais no marketplace.</li>
+      <li><strong>Dados de saúde adjacentes (apenas atletas):</strong> peso, percentual de gordura, medidas corporais, fotos de progresso, registros diários (sono, energia, dieta, treino). Tratados como <em>dados pessoais sensíveis</em>.</li>
+      <li><strong>Dados profissionais (trainers/nutricionistas):</strong> biografia, especialidades, número de registro CRN (nutricionistas), modalidade de atendimento.</li>
+      <li><strong>Conta:</strong> senha (armazenada exclusivamente como <em>hash</em> pelo provedor de autenticação) e token de sessão.</li>
+      <li><strong>Conteúdo gerado:</strong> mensagens de chat, planos de treino, planos alimentares, anamneses, agendamentos.</li>
+      <li><strong>Foto de perfil</strong> (opcional).</li>
+    </ul>
+
+    <h2>4. Finalidade e base legal</h2>
+    <ul>
+      <li><strong>Execução de contrato (Art. 7º, V):</strong> prestação do serviço — vincular atleta a profissional, exibir treinos, mensagens, agendamentos e planos.</li>
+      <li><strong>Consentimento (Art. 7º, I e Art. 11, I):</strong> dados sensíveis (medidas corporais, fotos de progresso, registros de saúde). Você consente explicitamente no cadastro e pode revogar a qualquer momento excluindo a conta.</li>
+      <li><strong>Legítimo interesse (Art. 7º, IX):</strong> registros mínimos de segurança e prevenção a fraude.</li>
+    </ul>
+
+    <h2>5. Com quem compartilhamos</h2>
+    <ul>
+      <li><strong>Profissional vinculado:</strong> o personal trainer e/ou nutricionista ao qual você se conecta acessa o que for relevante para o acompanhamento (treinos, medidas, registros diários, plano alimentar, anamnese). Você controla esse compartilhamento pela configuração de compartilhamento entre profissionais.</li>
+      <li><strong>Operadores:</strong> Supabase Inc. (banco de dados, autenticação e armazenamento) e Cloudflare, Inc. (hospedagem e rede). Tratam os dados em nosso nome, mediante contrato e instruções.</li>
+      <li><strong>Não vendemos seus dados</strong> e não os utilizamos para publicidade de terceiros.</li>
+    </ul>
+
+    <h2>6. Transferência internacional</h2>
+    <p>Nossos operadores podem processar e armazenar dados em servidores localizados fora do Brasil. Quando isso ocorre, exigimos salvaguardas contratuais adequadas, conforme o Art. 33 da LGPD.</p>
+
+    <h2>7. Retenção</h2>
+    <p>Mantemos seus dados enquanto a conta estiver ativa. Ao excluir a conta (Perfil → Excluir conta), os dados são apagados em cascata em até 30 dias, exceto registros mínimos exigidos por lei (ex.: logs de segurança e obrigações regulatórias).</p>
+
+    <h2>8. Seus direitos (Art. 18 da LGPD)</h2>
+    <p>A qualquer momento, você pode:</p>
+    <ul>
+      <li>Acessar seus dados (Perfil → visualizar/editar);</li>
+      <li>Corrigir dados inexatos;</li>
+      <li>Solicitar a exclusão (Perfil → Excluir conta);</li>
+      <li>Solicitar portabilidade, anonimização ou revogação de consentimento entrando em contato com o DPO.</li>
+    </ul>
+
+    <h2>9. Segurança</h2>
+    <p>Senhas são armazenadas como hash. Tokens de sessão ficam em armazenamento seguro do dispositivo. Todo o tráfego ocorre por HTTPS. Aplicamos Row-Level Security no banco de dados — outro usuário não consegue ler seus dados a menos que você o tenha vinculado como profissional ou atleta.</p>
+
+    <h2>10. Cookies e análises</h2>
+    <p>O aplicativo não utiliza cookies de rastreamento publicitário nem SDKs de publicidade de terceiros. Eventuais identificadores técnicos são usados apenas para manter a sessão e a segurança.</p>
+
+    <h2>11. Menores de idade</h2>
+    <p>O serviço não é destinado a menores de 18 anos sem o consentimento e a supervisão dos responsáveis legais.</p>
+
+    <h2>12. Alterações</h2>
+    <p>Esta política pode ser atualizada. Mudanças relevantes serão notificadas pelo aplicativo e refletidas na data de "última atualização" acima.</p>
+
+    <h2>13. Contato</h2>
+    <p>Para exercer seus direitos ou tirar dúvidas: <a href="mailto:contact@ironlynk.app">contact@ironlynk.app</a>.</p>
+  </div>
+
+  <!-- ===================== EN ===================== -->
+  <div data-lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: June 6, 2026</p>
+
+    <div class="note">⚖️ Base document drafted from the app's actual data mapping and standard market practice, aligned with Brazil's LGPD (Law 13.709/2018). <span class="todo">[Pending legal review and completion of the legal entity details.]</span></div>
+
+    <h2>1. Who we are</h2>
+    <p>IronLynk is a platform that connects students (athletes), personal trainers and nutritionists. This policy describes how we collect, use, share and protect your personal data, in accordance with the Brazilian General Data Protection Law (LGPD, Law 13.709/2018).</p>
+
+    <h2>2. Controller and DPO</h2>
+    <p>Controller: <span class="todo">[LEGAL ENTITY / TAX ID — to be completed]</span>, operating under the IronLynk brand. Data Protection Officer (DPO): <a href="mailto:contact@ironlynk.app">contact@ironlynk.app</a>.</p>
+
+    <h2>3. Data we collect</h2>
+    <p>We collect only what the service needs:</p>
+    <ul>
+      <li><strong>Identification:</strong> full name, e-mail, phone, date of birth, sex.</li>
+      <li><strong>Location:</strong> declared city and, optionally, approximate coordinates — used for professional search in the marketplace.</li>
+      <li><strong>Health-adjacent data (students only):</strong> weight, body fat percentage, body measurements, progress photos, daily logs (sleep, energy, diet, workout). Treated as <em>sensitive personal data</em>.</li>
+      <li><strong>Professional data (trainers/nutritionists):</strong> bio, specialties, CRN registration number (nutritionists), session modality.</li>
+      <li><strong>Account:</strong> password (stored solely as a <em>hash</em> by the auth provider) and session token.</li>
+      <li><strong>User-generated content:</strong> chat messages, workout plans, meal plans, intake forms, appointments.</li>
+      <li><strong>Profile photo</strong> (optional).</li>
+    </ul>
+
+    <h2>4. Purpose and legal basis</h2>
+    <ul>
+      <li><strong>Contract performance (Art. 7, V):</strong> providing the service — linking student to professional, displaying workouts, messages, bookings and plans.</li>
+      <li><strong>Consent (Art. 7, I and Art. 11, I):</strong> sensitive data (body measurements, progress photos, health logs). You explicitly consent at signup and may withdraw at any time by deleting your account.</li>
+      <li><strong>Legitimate interest (Art. 7, IX):</strong> minimal security and fraud-prevention records.</li>
+    </ul>
+
+    <h2>5. Who we share with</h2>
+    <ul>
+      <li><strong>Linked professional:</strong> the trainer and/or nutritionist you connect to can access what is relevant for follow-up (workouts, measurements, daily logs, meal plan, intake form). You control this via the cross-professional sharing setting.</li>
+      <li><strong>Processors:</strong> Supabase Inc. (database, authentication, storage) and Cloudflare, Inc. (hosting and network). They process data on our behalf, under contract and instruction.</li>
+      <li><strong>We do not sell your data</strong> and do not use it for third-party advertising.</li>
+    </ul>
+
+    <h2>6. International transfer</h2>
+    <p>Our processors may process and store data on servers located outside Brazil. When this occurs, we require appropriate contractual safeguards under Art. 33 of the LGPD.</p>
+
+    <h2>7. Retention</h2>
+    <p>We keep your data while the account is active. When you delete the account (Profile → Delete account), data is cascade-deleted within 30 days, except minimum records required by law (e.g. security logs and regulatory obligations).</p>
+
+    <h2>8. Your rights (Art. 18 LGPD)</h2>
+    <p>At any time you may:</p>
+    <ul>
+      <li>Access your data (Profile → view/edit);</li>
+      <li>Correct inaccurate data;</li>
+      <li>Request deletion (Profile → Delete account);</li>
+      <li>Request portability, anonymization or withdraw consent by contacting the DPO.</li>
+    </ul>
+
+    <h2>9. Security</h2>
+    <p>Passwords are stored as hashes. Session tokens live in the device's secure storage. All traffic uses HTTPS. We apply Row-Level Security in the database — another user cannot read your data unless you have linked them as a professional or student.</p>
+
+    <h2>10. Cookies and analytics</h2>
+    <p>The app does not use advertising tracking cookies or third-party ad SDKs. Any technical identifiers are used only to maintain session and security.</p>
+
+    <h2>11. Minors</h2>
+    <p>The service is not intended for users under 18 without the consent and supervision of their legal guardians.</p>
+
+    <h2>12. Changes</h2>
+    <p>This policy may be updated. Relevant changes will be notified through the app and reflected in the "last updated" date above.</p>
+
+    <h2>13. Contact</h2>
+    <p>To exercise your rights or ask questions: <a href="mailto:contact@ironlynk.app">contact@ironlynk.app</a>.</p>
+  </div>
+
+  <footer>
+    <p>© 2026 IronLynk · <a href="termos.html">Termos de Uso / Terms of Use</a></p>
+  </footer>
+</div>
+
+<script>
+  function setLang(l) {
+    document.documentElement.lang = l === 'pt' ? 'pt-BR' : 'en';
+    document.querySelectorAll('[data-lang]').forEach(function (el) {
+      el.classList.toggle('show', el.getAttribute('data-lang') === l);
+    });
+    document.getElementById('bt-pt').classList.toggle('active', l === 'pt');
+    document.getElementById('bt-en').classList.toggle('active', l === 'en');
+    try { localStorage.setItem('ll_lang', l); } catch (e) {}
+  }
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('ll_lang'); } catch (e) {}
+    var nav = (navigator.language || 'pt').slice(0, 2);
+    setLang(saved || (nav === 'en' ? 'en' : 'pt'));
+  })();
+</script>
+</body>
+</html>

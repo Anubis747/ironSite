@@ -1,0 +1,16 @@
+# Aliases — URLs em inglês e sem extensão apontam pros arquivos reais.
+# Úteis nos formulários da App Store / Google Play, que costumam usar /privacy e /terms.
+/privacy        /privacidade.html   301
+/privacy/       /privacidade.html   301
+/privacy.html   /privacidade.html   301
+/privacidade    /privacidade.html   301
+/terms          /termos.html        301
+/terms/         /termos.html        301
+/terms.html     /termos.html        301
+/termos         /termos.html        301
+/support        /suporte/           301
+/support/       /suporte/           301
+/suporte        /suporte/           301
+
+# Qualquer outra rota cai na home (a landing é uma página só).
+/*              /index.html         200

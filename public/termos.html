@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Termos de Uso · IronLynk</title>
+<meta name="description" content="Termos de Uso do IronLynk — condições de utilização da plataforma que conecta atletas, personal trainers e nutricionistas." />
+<style>
+  :root {
+    --bg: #000000; --surface: #111114; --border: #26262b;
+    --text: #f5f5f7; --muted: #9a9aa3; --accent: #e5484d;
+    --maxw: 760px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 48px 24px 96px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 8px; flex-wrap: wrap; }
+  .brand { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
+  .brand span { color: var(--accent); }
+  .lang { display: flex; gap: 4px; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 4px; }
+  .lang button { background: none; border: none; color: var(--muted); font-size: 13px; font-weight: 600;
+    padding: 4px 12px; border-radius: 999px; cursor: pointer; }
+  .lang button.active { background: var(--accent); color: #fff; }
+  h1 { font-size: 30px; letter-spacing: -0.03em; margin: 24px 0 4px; }
+  .updated { color: var(--muted); font-size: 13px; margin-bottom: 32px; }
+  h2 { font-size: 18px; margin: 36px 0 10px; letter-spacing: -0.01em; }
+  p, li { color: #dcdce2; font-size: 15px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .note { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px;
+    color: var(--muted); font-size: 13px; margin: 28px 0; }
+  .warn { background: rgba(229,72,77,0.08); border: 1px solid var(--accent); border-radius: 12px; padding: 16px 18px;
+    color: #f1c0c2; font-size: 14px; margin: 28px 0; }
+  .todo { color: var(--accent); font-weight: 600; }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+  [data-lang] { display: none; }
+  [data-lang].show { display: block; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Iron<span>Lynk</span></div>
+    <div class="lang">
+      <button id="bt-pt" class="active" onclick="setLang('pt')">PT</button>
+      <button id="bt-en" onclick="setLang('en')">EN</button>
+    </div>
+  </header>
+
+  <!-- ===================== PT ===================== -->
+  <div data-lang="pt" class="show">
+    <h1>Termos de Uso</h1>
+    <p class="updated">Última atualização: 06 de junho de 2026</p>
+
+    <div class="note">⚖️ Documento base redigido a partir do funcionamento real do aplicativo e das práticas de mercado. <span class="todo">[Pendente de revisão jurídica e do preenchimento da razão social/CNPJ e foro.]</span></div>
+
+    <h2>1. Aceitação</h2>
+    <p>Ao criar uma conta ou usar o IronLynk ("Serviço"), você concorda com estes Termos de Uso e com a <a href="privacidade.html">Política de Privacidade</a>. Se não concordar, não utilize o Serviço.</p>
+
+    <h2>2. O que é o IronLynk</h2>
+    <p>O IronLynk é uma <strong>plataforma tecnológica</strong> que conecta atletas a personal trainers e nutricionistas, permitindo a criação e o acompanhamento de treinos, planos alimentares, medidas, anamneses, mensagens e agendamentos. O IronLynk <strong>não presta serviços de treinamento físico, nutrição ou saúde</strong> — esses serviços são prestados pelos profissionais independentes que utilizam a plataforma.</p>
+
+    <h2>3. Elegibilidade</h2>
+    <p>Você declara ter pelo menos 18 anos, ou estar autorizado e supervisionado por um responsável legal. Profissionais (personal trainers e nutricionistas) declaram possuir as qualificações e registros profissionais exigidos por lei (ex.: CREF para educadores físicos, CRN para nutricionistas).</p>
+
+    <div class="warn">
+      <strong>⚠️ Aviso de saúde.</strong> O conteúdo disponibilizado no IronLynk — incluindo treinos, planos alimentares e recomendações de profissionais — tem finalidade informativa e <strong>não substitui aconselhamento, diagnóstico ou tratamento médico</strong>. Consulte um médico antes de iniciar qualquer programa de exercícios ou dieta, especialmente se você tiver condições de saúde preexistentes. O uso das informações é de sua responsabilidade e risco.
+    </div>
+
+    <h2>4. Contas e segurança</h2>
+    <ul>
+      <li>Você é responsável por manter a confidencialidade das suas credenciais e por toda a atividade na sua conta.</li>
+      <li>As informações fornecidas devem ser verdadeiras, exatas e atualizadas.</li>
+      <li>Você pode excluir sua conta a qualquer momento em Perfil → Excluir conta, o que apaga seus dados conforme a Política de Privacidade.</li>
+    </ul>
+
+    <h2>5. Relação entre profissionais e atletas</h2>
+    <p>A relação de prestação de serviço se estabelece diretamente entre o profissional e o atleta. O IronLynk apenas fornece as ferramentas. Não somos parte de eventuais acordos, pagamentos ou obrigações entre as partes e não nos responsabilizamos pela qualidade, adequação ou resultado dos serviços prestados pelos profissionais.</p>
+
+    <h2>6. Uso aceitável</h2>
+    <p>Você concorda em não:</p>
+    <ul>
+      <li>Usar o Serviço para fins ilegais ou não autorizados;</li>
+      <li>Enviar conteúdo ofensivo, difamatório, fraudulento ou que viole direitos de terceiros;</li>
+      <li>Tentar acessar contas, dados ou sistemas sem autorização;</li>
+      <li>Interferir na segurança ou no funcionamento da plataforma;</li>
+      <li>Coletar dados de outros usuários sem consentimento.</li>
+    </ul>
+
+    <h2>7. Conteúdo do usuário</h2>
+    <p>Você mantém a titularidade do conteúdo que cria (treinos, planos, mensagens, fotos). Ao enviá-lo, você concede ao IronLynk uma licença limitada, não exclusiva, para armazenar e exibir esse conteúdo às partes vinculadas, com a finalidade exclusiva de operar o Serviço.</p>
+
+    <h2>8. Propriedade intelectual</h2>
+    <p>A marca IronLynk, o software, o design e os demais elementos da plataforma são protegidos e pertencem ao IronLynk. Estes Termos não concedem qualquer direito sobre eles além do uso normal do Serviço.</p>
+
+    <h2>9. Pagamentos</h2>
+    <p>Durante a fase beta, o uso da plataforma é gratuito. Caso planos pagos sejam introduzidos, os preços e condições serão informados previamente, e estes Termos serão atualizados.</p>
+
+    <h2>10. Disponibilidade e alterações</h2>
+    <p>Empenhamo-nos para manter o Serviço disponível, mas ele é fornecido "no estado em que se encontra", sem garantia de funcionamento ininterrupto. Podemos modificar, suspender ou descontinuar funcionalidades a qualquer momento.</p>
+
+    <h2>11. Limitação de responsabilidade</h2>
+    <p>Na máxima extensão permitida pela lei, o IronLynk não se responsabiliza por danos indiretos, lucros cessantes, perda de dados, lesões físicas ou prejuízos decorrentes do uso da plataforma ou dos serviços prestados por profissionais independentes.</p>
+
+    <h2>12. Indenização</h2>
+    <p>Você concorda em isentar o IronLynk de reclamações de terceiros decorrentes do seu uso do Serviço em violação a estes Termos ou à lei.</p>
+
+    <h2>13. Rescisão</h2>
+    <p>Podemos suspender ou encerrar o acesso de contas que violem estes Termos. Você pode encerrar sua conta a qualquer momento.</p>
+
+    <h2>14. Lei aplicável e foro</h2>
+    <p>Estes Termos são regidos pelas leis da República Federativa do Brasil. Fica eleito o foro da comarca de <span class="todo">[CIDADE/UF — a preencher]</span>, salvo disposição legal em contrário aplicável ao consumidor.</p>
+
+    <h2>15. Alterações destes Termos</h2>
+    <p>Podemos atualizar estes Termos. Mudanças relevantes serão notificadas pelo aplicativo e refletidas na data acima. O uso continuado após a atualização implica aceitação.</p>
+
+    <h2>16. Contato</h2>
+    <p>Dúvidas sobre estes Termos: <a href="mailto:contact@ironlynk.app">contact@ironlynk.app</a>.</p>
+  </div>
+
+  <!-- ===================== EN ===================== -->
+  <div data-lang="en">
+    <h1>Terms of Use</h1>
+    <p class="updated">Last updated: June 6, 2026</p>
+
+    <div class="note">⚖️ Base document drafted from the app's actual operation and standard market practice. <span class="todo">[Pending legal review and completion of the legal entity and jurisdiction details.]</span></div>
+
+    <h2>1. Acceptance</h2>
+    <p>By creating an account or using IronLynk (the "Service"), you agree to these Terms of Use and to the <a href="privacidade.html">Privacy Policy</a>. If you do not agree, do not use the Service.</p>
+
+    <h2>2. What IronLynk is</h2>
+    <p>IronLynk is a <strong>technology platform</strong> that connects students (athletes) with personal trainers and nutritionists, enabling the creation and tracking of workouts, meal plans, measurements, intake forms, messages and appointments. IronLynk <strong>does not provide fitness, nutrition or health services</strong> — those are provided by the independent professionals who use the platform.</p>
+
+    <h2>3. Eligibility</h2>
+    <p>You represent that you are at least 18 years old, or authorized and supervised by a legal guardian. Professionals (personal trainers and nutritionists) represent that they hold the professional qualifications and registrations required by law.</p>
+
+    <div class="warn">
+      <strong>⚠️ Health disclaimer.</strong> Content available on IronLynk — including workouts, meal plans and professional recommendations — is for informational purposes and <strong>is not a substitute for medical advice, diagnosis or treatment</strong>. Consult a physician before starting any exercise or diet program, especially if you have pre-existing health conditions. Use of the information is at your own responsibility and risk.
+    </div>
+
+    <h2>4. Accounts and security</h2>
+    <ul>
+      <li>You are responsible for keeping your credentials confidential and for all activity on your account.</li>
+      <li>The information you provide must be true, accurate and up to date.</li>
+      <li>You may delete your account at any time in Profile → Delete account, which erases your data per the Privacy Policy.</li>
+    </ul>
+
+    <h2>5. Professional–athlete relationship</h2>
+    <p>The service relationship is established directly between the professional and the athlete. IronLynk only provides the tools. We are not a party to any agreements, payments or obligations between the parties and are not responsible for the quality, suitability or outcome of services provided by professionals.</p>
+
+    <h2>6. Acceptable use</h2>
+    <p>You agree not to:</p>
+    <ul>
+      <li>Use the Service for illegal or unauthorized purposes;</li>
+      <li>Post offensive, defamatory, fraudulent content or content that infringes third-party rights;</li>
+      <li>Attempt to access accounts, data or systems without authorization;</li>
+      <li>Interfere with the security or operation of the platform;</li>
+      <li>Collect other users' data without consent.</li>
+    </ul>
+
+    <h2>7. User content</h2>
+    <p>You retain ownership of the content you create (workouts, plans, messages, photos). By submitting it, you grant IronLynk a limited, non-exclusive license to store and display that content to linked parties, solely to operate the Service.</p>
+
+    <h2>8. Intellectual property</h2>
+    <p>The IronLynk brand, software, design and other platform elements are protected and belong to IronLynk. These Terms grant no rights over them beyond normal use of the Service.</p>
+
+    <h2>9. Payments</h2>
+    <p>During the beta phase, use of the platform is free. Should paid plans be introduced, prices and conditions will be communicated in advance and these Terms updated.</p>
+
+    <h2>10. Availability and changes</h2>
+    <p>We strive to keep the Service available, but it is provided "as is", with no guarantee of uninterrupted operation. We may modify, suspend or discontinue features at any time.</p>
+
+    <h2>11. Limitation of liability</h2>
+    <p>To the maximum extent permitted by law, IronLynk is not liable for indirect damages, lost profits, data loss, physical injury or losses arising from use of the platform or from services provided by independent professionals.</p>
+
+    <h2>12. Indemnification</h2>
+    <p>You agree to hold IronLynk harmless from third-party claims arising from your use of the Service in violation of these Terms or the law.</p>
+
+    <h2>13. Termination</h2>
+    <p>We may suspend or terminate access for accounts that violate these Terms. You may close your account at any time.</p>
+
+    <h2>14. Governing law and jurisdiction</h2>
+    <p>These Terms are governed by the laws of the Federative Republic of Brazil. The courts of <span class="todo">[CITY/STATE — to be completed]</span> are elected, except where consumer-protection law provides otherwise.</p>
+
+    <h2>15. Changes to these Terms</h2>
+    <p>We may update these Terms. Relevant changes will be notified through the app and reflected in the date above. Continued use after an update constitutes acceptance.</p>
+
+    <h2>16. Contact</h2>
+    <p>Questions about these Terms: <a href="mailto:contact@ironlynk.app">contact@ironlynk.app</a>.</p>
+  </div>
+
+  <footer>
+    <p>© 2026 IronLynk · <a href="privacidade.html">Política de Privacidade / Privacy Policy</a></p>
+  </footer>
+</div>
+
+<script>
+  function setLang(l) {
+    document.documentElement.lang = l === 'pt' ? 'pt-BR' : 'en';
+    document.querySelectorAll('[data-lang]').forEach(function (el) {
+      el.classList.toggle('show', el.getAttribute('data-lang') === l);
+    });
+    document.getElementById('bt-pt').classList.toggle('active', l === 'pt');
+    document.getElementById('bt-en').classList.toggle('active', l === 'en');
+    try { localStorage.setItem('ll_lang', l); } catch (e) {}
+  }
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('ll_lang'); } catch (e) {}
+    var nav = (navigator.language || 'pt').slice(0, 2);
+    setLang(saved || (nav === 'en' ? 'en' : 'pt'));
+  })();
+</script>
+</body>
+</html>
